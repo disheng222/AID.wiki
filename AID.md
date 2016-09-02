@@ -1,3 +1,5 @@
+**AID: Adaptive Impact Driven Detection library for corruption detection**
+
 AID provides a way for HPC users of dynamic simulations over multiple time steps to detect corruptions that impact the results of their execution.
 
 AID is designed to monitor the state data of the application: variables that are the outcome of the execution.
