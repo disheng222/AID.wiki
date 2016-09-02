@@ -4,7 +4,7 @@ AID is designed to monitor the state data of the application: variables that are
 
 AID is a library offering functions to help programmers defining which variable should be monitored.
 
-AID offers only detection. For recovery we suggest to combine AID with FTI. But AID could be used in combination with any other recovery library.
+AID offers only detection. AID could be used in combination with any other recovery library, such as FTI (Fault Tolerance Interface: https://github.com/leobago/fti).
 
 AID is simple to use: 
 
